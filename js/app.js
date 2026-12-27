@@ -58,13 +58,13 @@
           <button class="menu-button" id="menuButton" aria-label="Open navigation">☰</button>
           <div class="search-box">
             ${icons.search}
-            <input id="searchInput" type="search" placeholder="Search files and folders..." autocomplete="off">
+            <input id="searchInput" type="search" placeholder="Search files and folders..." autocomplete="on">
             <kbd>⌘ Search</kbd>
           </div>
           <div class="top-actions">
             <button class="top-icon" id="helpButton" aria-label="Help">${icons.help}</button>
             <button class="top-icon notification" id="notificationButton" aria-label="Notifications">${icons.bell}<b>3</b></button>
-            <div class="account-chip"><div class="avatar small">A</div><strong>Aditya Yadav</strong><span>⌄</span></div>
+            <div class="account-chip"><div class="avatar small">AY</div><strong>Aditya Yadav</strong><span>⌘</span></div>
           </div>
         </header>`;
     }
@@ -95,9 +95,9 @@ const icons={
   image:`<svg viewBox="0 0 48 48"><rect x="6" y="7" width="36" height="34" rx="5" fill="#7138df"/><circle cx="17" cy="17" r="4" fill="#fff"/><path d="m10 35 10-11 7 7 5-6 7 10" fill="none" stroke="#fff" stroke-width="2.5"/></svg>`,
   zip:`<svg viewBox="0 0 48 48"><path d="M10 5h23l5 5v32H10z" fill="#f1c40f"/><path d="M28 5v7h7" fill="none" stroke="#725900" stroke-width="2"/><path d="M22 11h5v4h-5v4h5v4h-5v4h5v4h-5" fill="none" stroke="#725900" stroke-width="2"/></svg>`,
   csv:`<svg viewBox="0 0 48 48"><rect x="7" y="4" width="34" height="40" rx="5" fill="#15b875"/><path d="M13 16h22M13 24h22M13 32h22M21 11v26M29 11v26" stroke="#083b26" stroke-width="2"/></svg>`,
-  text:`<svg viewBox="0 0 48 48"><rect x="7" y="4" width="34" height="40" rx="5" fill="#aeb2bd"/><path d="M15 15h18M15 22h18M15 29h14" stroke="#343842" stroke-width="2.4"/></svg>`,
-  generic:`<svg viewBox="0 0 48 48"><path d="M10 4h22l6 6v34H10z" fill="#561dc9"/><path d="M32 4v8h8" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 22h16M16 28h16M16 34h11" stroke="#fff" stroke-width="2"/></svg>`,
-  folder:`<svg viewBox="0 0 48 48"><path d="M5 12a5 5 0 0 1 5-5h11l4 5h13a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z" fill="#6f35ff"/><path d="M7 16h34" stroke="#9d70ff" stroke-width="2"/></svg>`,
+  text:`<svg viewBox="0 0 48 48"><rect x="7" y="4" width="34" height="40" rx="5" fill="#aeb2bd"/><path d="M15 15h18M15 22h18M15 29h14" stroke="#3360d2" stroke-width="2.4"/></svg>`,
+  generic:`<svg viewBox="0 0 48 48"><path d="M10 4h22l6 6v34H10z" fill="#605d66"/><path d="M32 4v8h8" fill="none" stroke="#fff" stroke-width="2"/><path d="M16 22h16M16 28h16M16 34h11" stroke="#fff" stroke-width="2"/></svg>`,
+  folder:`<svg viewBox="0 0 48 48"><path d="M5 12a5 5 0 0 1 5-5h11l4 5h13a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z" fill="#471db0"/><path d="M7 16h34" stroke="#9d70ff" stroke-width="2"/></svg>`,
   eye:`<svg viewBox="0 0 24 24"><path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.5"/></svg>`,
   download:`<svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg>`,
   more:`<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/><circle cx="12" cy="19" r="1.5" fill="currentColor" stroke="none"/></svg>`,
